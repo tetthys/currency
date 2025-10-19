@@ -1,0 +1,15 @@
+{
+  "name": "tetthys/currency",
+  "description": "Lightweight, framework-agnostic currency converter (fixed-scale decimal, PHP 8.3+).",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Tetthys\\Currency\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.3",
+    "ext-bcmath": "*"
+  }
+}
